@@ -7,7 +7,7 @@
 ## DEMO AND GITHUB REPOSITORY LINKS
 
 > [!IMPORTANT]
-> - ⚡ **Live Render Backend API**: [https://shopez-backend-2938.onrender.com](https://shopez-backend-2938.onrender.com)
+> - ⚡ **Live Render Backend API**: [https://shopez-e-commerce-t3jc.onrender.com](https://shopez-e-commerce-t3jc.onrender.com)
 > - 🐙 **GitHub Repository**: [https://github.com/velmurugan657/Shopez_E-commerce](https://github.com/velmurugan657/Shopez_E-commerce)
 > - 🔑 **Pre-configured Admin Account**:
 >   - **Account Email**: `admin@gmail.com`
