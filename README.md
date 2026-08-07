@@ -10,6 +10,7 @@
 > - 🌐 **Live Frontend Website (Vercel)**: [https://shopez-e-commerce-teal.vercel.app/](https://shopez-e-commerce-teal.vercel.app/)
 > - ⚡ **Live Render Backend API**: [https://shopez-e-commerce-t3jc.onrender.com](https://shopez-e-commerce-t3jc.onrender.com)
 > - 🐙 **GitHub Repository**: [https://github.com/velmurugan657/Shopez_E-commerce](https://github.com/velmurugan657/Shopez_E-commerce)
+> - 📄 **Project Documentation**: [Google Drive Link](https://drive.google.com/drive/folders/1xch2W0uefDKxvdPXfQ96hPrebSqcxsK5?usp=sharing)
 > - 🔑 **Pre-configured Admin Account**:
 >   - **Account Email**: `admin@gmail.com`
 >   - **Password**: `admin123`
@@ -241,6 +242,7 @@ npm run dev
 - **Live Frontend Website (Vercel)**: [https://shopez-e-commerce-teal.vercel.app/](https://shopez-e-commerce-teal.vercel.app/)
 - **Live Render Backend API**: [https://shopez-e-commerce-t3jc.onrender.com](https://shopez-e-commerce-t3jc.onrender.com)
 - **GitHub Repository**: [https://github.com/velmurugan657/Shopez_E-commerce](https://github.com/velmurugan657/Shopez_E-commerce)
+- **Project Documentation**: [Google Drive Link](https://drive.google.com/drive/folders/1xch2W0uefDKxvdPXfQ96hPrebSqcxsK5?usp=sharing)
 - **Admin Email**: `admin@gmail.com`
 - **Admin Password**: `admin123`
 
